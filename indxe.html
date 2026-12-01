@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ركن الكتب - تصميم جديد</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, sans-serif;
+        background-color: #f4f6f9;
+        color: #1e293b;
+        line-height: 1.6;
+      }
+
+      .topbar {
+        background-color: #0f172a;
+        color: #ffffff;
+        padding: 18px 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 4px solid #f59e0b;
+      }
+
+      .topbar .brand {
+        font-size: 1.4rem;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        color: #fbbf24;
+      }
+
+      .topbar .menu {
+        display: flex;
+        gap: 18px;
+        list-style: none;
+      }
+
+      .topbar .menu a {
+        color: #e2e8f0;
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+
+      .topbar .menu a:hover {
+        color: #fbbf24;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 24px auto;
+        padding: 0 16px;
+      }
+
+      .intro {
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 12px;
+        margin-bottom: 22px;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      }
+
+      .books-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .book-card {
+        background: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .book-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .book-card .content {
+        padding: 16px;
+      }
+
+      .book-card .badge {
+        display: inline-block;
+        background: #fef3c7;
+        color: #92400e;
+        font-size: 0.8rem;
+        font-weight: bold;
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 8px;
+      }
+
+      .book-card h2 {
+        font-size: 1.1rem;
+        margin-bottom: 6px;
+      }
+
+      .book-card p {
+        font-size: 0.9rem;
+        color: #475569;
+      }
+
+      .bottom-bar {
+        background: #0f172a;
+        color: #cbd5e1;
+        text-align: center;
+        padding: 18px;
+        font-size: 0.9rem;
+        margin-top: 36px;
+      }
+
+      /* شاشات متوسطة */
+      @media (min-width: 600px) {
+        .topbar {
+          flex-direction: row;
+          justify-content: space-between;
+        }
+
+        .books-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      /* شاشات كبيرة */
+      @media (min-width: 920px) {
+        .books-grid {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">ركن الكتب</div>
+      <ul class="menu">
+        <li><a href="#latest">الجديد</a></li>
+        <li><a href="#categories">التصنيفات</a></li>
+        <li><a href="#about">حول الموقع</a></li>
+      </ul>
+    </header>
+
+    <main class="container">
+      <section class="intro" id="about">
+        <h1>مختارات القراءة والمطالعة</h1>
+        <p>
+          صفحة عرض بسيطة ومرتبة تستعمل شبكة الأعمدة المتجاوبة باش تبدل عدد
+          البطاقات حسب عرض الشاشة.
+        </p>
+      </section>
+
+      <section class="books-grid" id="latest">
+        <article class="book-card">
+          <img src="https://picsum.photos/id/24/500/350" alt="كتاب 1" />
+          <div class="content">
+            <span class="badge">برمجة</span>
+            <h2>أساسيات الويب</h2>
+            <p>مدخل عملي لفهم بناء الصفحات وتنسيقها.</p>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="https://picsum.photos/id/180/500/350" alt="كتاب 2" />
+          <div class="content">
+            <span class="badge">تقنية</span>
+            <h2>أدوات العمل اليومي</h2>
+            <p>تنظيم الملفات وسرعة الإنجاز على الحاسوب.</p>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="https://picsum.photos/id/367/500/350" alt="كتاب 3" />
+          <div class="content">
+            <span class="badge">فكر</span>
+            <h2>التفكير الواضح</h2>
+            <p>خطوات عملية لتبسيط القرارات وحل المشاكل.</p>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="https://picsum.photos/id/403/500/350" alt="كتاب 4" />
+          <div class="content">
+            <span class="badge">إنتاجية</span>
+            <h2>إدارة الوقت</h2>
+            <p>كيف توزع وقتك بين الدراسة والعمل والراحة.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="bottom-bar" id="categories">
+      جميع الحقوق محفوظة © 2026 - ركن الكتب
+    </footer>
+  </body>
+</html>
